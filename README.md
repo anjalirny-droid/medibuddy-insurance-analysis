@@ -48,8 +48,15 @@ Average amount spent per policy: **₹13,270**
 ## How to Run
 
 1. Install the libraries:
-   ```
-   pip install pandas numpy matplotlib seaborn scikit-learn openpyxl notebook
-   ```
+ ```
+     pip install -r requirements.txt
+ ```
 2. Keep the notebook and both Excel files in the same folder.
 3. Open `Medibuddy_Analysis.ipynb` in Jupyter and run all cells.
+
+## What the Notebook Includes
+
+- Answers to all 8 business questions, each with a short written explanation
+- Statistical tests (t-test, ANOVA, correlation) to check whether differences are significant
+- Notes on small groups (4–5 children, underweight) whose results are not reliable
+- Comparison of 4 machine learning models, with cross-validation and GridSearchCV tuning
